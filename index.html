@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MININOC</title>
+    <style>
+        :root {
+            /* Dark grey background */
+            --bg-color: #242424; 
+            /* Very light brown, muted to avoid looking tan */
+            --text-color: #d8c3b5; 
+            /* Neon green, slightly softened for eye comfort */
+            --neon-green: #5ced73; 
+            /* White for the ASCII art */
+            --ascii-color: #ffffff; 
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            letter-spacing: 0.2rem;
+            margin-bottom: 1rem;
+            color: var(--neon-green);
+            /* Adds a subtle neon glow effect */
+            text-shadow: 0 0 10px rgba(92, 237, 115, 0.4); 
+            border-bottom: 2px dashed var(--neon-green);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .ascii-art {
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre;
+            text-align: left;
+            display: inline-block;
+            margin: 2rem 0;
+            font-size: 1.2rem;
+            line-height: 1.2;
+            color: var(--ascii-color);
+        }
+
+        .description {
+            max-width: 600px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .quote {
+            max-width: 500px;
+            font-size: 1rem;
+            font-style: italic;
+            line-height: 1.5;
+            margin: 3rem auto 1rem;
+            padding: 0 20px;
+            opacity: 0.85;
+        }
+
+        .quote-author {
+            display: block;
+            margin-top: 10px;
+            font-style: normal;
+            font-size: 0.9rem;
+            color: var(--neon-green);
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MININOC</h1>
+    </header>
+
+    <div class="ascii-art">
+      (  )   (   )  )
+       ) (   )  (  (
+       ( )  (    ) )
+       _____________
+      &lt;_____________&gt; ___
+      |             |/ _ \
+      |               | | |
+      |               |_| |
+   ___|             |\___/
+  /    \___________/    \
+  \_____________________/
+    </div>
+
+    <p class="description">
+        I will put my projects here soon. This is my creative blog more to track my career path, personal projects, and memories.
+    </p>
+
+    <blockquote class="quote">
+        "If I couldn't, three times a day, be allowed to drink my little cup of coffee, in my anguish I will turn into a shriveled-up roast goat."
+        <span class="quote-author">— Johann Sebastian Bach</span>
+    </blockquote>
+
+</body>
+</html>
